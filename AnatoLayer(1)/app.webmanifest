@@ -1,0 +1,16 @@
+{
+ "name": "AnatoLayer",
+ "short_name": "AnatoLayer",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#1c1422",
+ "theme_color": "#2a1a33",
+ "lang": "de",
+ "icons": [
+  {
+   "src": "symbol.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
